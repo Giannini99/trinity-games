@@ -1,0 +1,50 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --trinity-navy: #0B1F3A;
+  --trinity-blue: #2F80ED;
+  --trinity-light-blue: #7DB7F0;
+  --trinity-gray: #F2F4F7;
+  --trinity-dark-gray: #4B5563;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--trinity-gray);
+}
+:root {
+  --trinity-page-blue: #eaf4ff;
+}
+
+body {
+  background-color: var(--trinity-page-blue);
+}
+
+.trinity-navbar.p-menubar {
+  background-color: #ffffff;
+  border: none;
+  border-bottom: 1px solid #dbeafe;
+}
+
+.trinity-navbar .p-menuitem-link .p-menuitem-text,
+.trinity-navbar .p-menuitem-link .p-menuitem-icon,
+.trinity-navbar .p-submenu-icon {
+  color: var(--trinity-blue) !important;
+  font-weight: 600;
+}
+
+.trinity-navbar .p-menuitem-link:hover .p-menuitem-text,
+.trinity-navbar .p-menuitem-link:hover .p-menuitem-icon,
+.trinity-navbar .p-menuitem-link:hover .p-submenu-icon {
+  color: var(--trinity-navy) !important;
+}
+
+.trinity-user-button span,
+.trinity-user-button .pi {
+  color: var(--trinity-blue) !important;
+  font-weight: 600;
+}

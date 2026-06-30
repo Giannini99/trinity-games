@@ -1,0 +1,17 @@
+# Front-end
+client/node_modules/
+client/dist/
+client/.env
+
+# Back-end
+trinity/target/
+trinity/.env
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
